@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🌍 Travel Agent</h1>
+            <p class="subtitle">Discover amazing countries around the world</p>
+        </header>
+        <!-- Search -->
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="countryInput" placeholder="Enter a country name (e.g., Japan, France, Brazil, Armenia)">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div id="messageBox" class="message"></div>
+        </div>
+        <!-- Countent -->
+        <div class="content-grid">
+            <div id="countryDetails" class="country-details"></div>
+            
+            <div class="liked-section">
+                <h2>❤️ Liked Countries</h2>
+                <ul id="likedList" class="liked-list">
+                <li class="empty-state">No liked countries yet. Start exploring!</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
